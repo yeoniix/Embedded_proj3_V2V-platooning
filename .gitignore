@@ -1,0 +1,7 @@
+.DS_Store
+Debug/
+Release/
+.metadata/
+*.o
+*.elf
+__pycache__/
